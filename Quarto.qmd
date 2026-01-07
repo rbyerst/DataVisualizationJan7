@@ -1,0 +1,12 @@
+---
+title: "Quarto Doc"
+author: "Kat"
+format: pdf
+editor: visual
+---
+
+Here's a Quarto file
+
+```{r}
+#r code goes here
+```
